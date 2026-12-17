@@ -1,6 +1,6 @@
 # Timeline Location History
 
-Insert places recorded by the [Timeline](https://timeline.place) iPhone app into any Obsidian note, or sync each day's stops to your daily notes.
+Insert places recorded by the [Timeline](https://timeline.place) iPhone app into any Obsidian note, or sync each day's stops to your daily notes. See the [Obsidian plugin guide and interactive preview](https://timeline.place/use-cases/obsidian).
 
 ```markdown
 ## Places
